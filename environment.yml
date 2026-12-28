@@ -1,0 +1,8 @@
+name: multiplication-env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.14.7
+  - pytest
