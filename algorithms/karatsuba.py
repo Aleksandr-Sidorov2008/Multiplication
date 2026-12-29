@@ -1,4 +1,4 @@
-from column import multiply_column
+from algorithms.column import multiply_column
 
 def multiply_karatsuba_column(a:int,b:int):
     """Multiolication by Karatsuba method using column method as threshold"""

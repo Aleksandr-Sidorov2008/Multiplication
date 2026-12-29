@@ -15,7 +15,7 @@ def test_column():
     assert multiply_column(548,86565) == 47437620
 
 def test_karatsuba_column():
-    assert test_karatsuba_column(548,86565) == 47437620
+    assert multiply_karatsuba_column(548,86565) == 47437620
 
 def test_karatsuba_builtin():
-    assert test_karatsuba_builtin(548,86565) == 47437620
+    assert multiply_karatsuba_builtin(548,86565) == 47437620
